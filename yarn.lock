@@ -5304,7 +5304,7 @@ __metadata:
     framer-motion: "npm:12.23.12"
     gray-matter: "npm:4.0.3"
     input-otp: "npm:1.2.4"
-    jotai: "npm:2.10.0"
+    jotai: "npm:3.1.0"
     jsonwebtoken: "npm:9.0.2"
     lodash: "npm:4.18.1"
     lucide-react: "npm:0.446.0"
@@ -9052,18 +9052,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jotai@npm:2.10.0":
-  version: 2.10.0
-  resolution: "jotai@npm:2.10.0"
+"jotai@npm:3.1.0":
+  version: 3.1.0
+  resolution: "jotai@npm:3.1.0"
   peerDependencies:
-    "@types/react": ">=17.0.0"
-    react: ">=17.0.0"
+    "@types/react": ">=18.0.0"
+    react: ">=18.0.0"
   peerDependenciesMeta:
     "@types/react":
       optional: true
     react:
       optional: true
-  checksum: 10c0/81c619c1a82444bff50220dab1e2c10960f41922d46c9227004f6dd34db3a615ad596b277657c21d5935c50918936f04ffa858e494e1caf18e4ed60560e183d9
+  checksum: 10c0/387ce66451a6403b85c198938735e3aec83ff393fc8659c60f7c3ed4bf275d3f765f0811d42a1fa71490c6e89af76d7b1a220e250b287de53f94a214c4b5cdc0
   languageName: node
   linkType: hard
 
