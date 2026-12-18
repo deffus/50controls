@@ -15,7 +15,7 @@ jobs:
           DB_PASSWORD: ci-dummy-password
           NEXTAUTH_SECRET: ci-dummy-secret
         run: docker compose config --quiet
-      - uses: docker/setup-buildx-action@v3
+      - uses: docker/setup-buildx-action@v4
       - name: Build init target
         uses: docker/build-push-action@v6
         with:
