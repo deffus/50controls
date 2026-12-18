@@ -122,6 +122,20 @@ yarn dev
 
 Call `POST /api/reminders` daily (e.g. via cron, or a scheduled task) to generate in-app notifications and send email reminders for overdue and due-soon actions.
 
+## Recommended GitHub Actions
+
+This repository uses **Node.js 22**, **Yarn**, **Next.js 16 (standalone output)**, **Prisma 6 + PostgreSQL 16**, and a multi-stage **Docker** setup (`init` and `runner` targets), but does not yet include `.github/workflows/`. The following GitHub Actions are directly compatible with this stack:
+
+| Workflow / Action | Purpose | Compatibility Notes |
+|---|---|---|
+| `actions/checkout@v4` + `actions/setup-node@v4` | Lint, Prisma generate, and Next.js build | Pin `node-version: 22` and `cache: 'yarn'` to match `Dockerfile`; run `yarn install --non-interactive`, `yarn prisma generate && node docker/stage-client.cjs`, `yarn lint`, and `yarn build`. |
+| `docker/setup-buildx-action@v3` + `docker/build-push-action@v6` | Verify `Dockerfile` (`init` and `runner` targets) and `docker compose config --quiet` | Catches standalone tracing or Prisma client staging issues on PRs; use `cache-from`/`cache-to: type=gha` for fast rebuilds. |
+| `github/codeql-action@v3` (`javascript-typescript`) | SAST for Next.js API routes, Server Actions, and Prisma queries | Helps catch injection, auth bypass, and mass-assignment patterns automatically on pull requests. |
+| `actions/dependency-review-action@v4` | Flag vulnerable npm/Yarn dependencies on PRs | Blocks PRs introducing known CVEs in `package.json` / `yarn.lock`. |
+| `aquasecurity/trivy-action` | Scan filesystem dependencies and built Docker images (`app`, `init`) | Pairs with `docker/build-push-action` (`load: true`) to audit Alpine/Node packages before release. |
+| `gitleaks/gitleaks-action@v2` | Secret scanning on pushes and PRs | Prevents accidental commits of `.env`, `NEXTAUTH_SECRET`, or `DB_PASSWORD` values. |
+| Dependabot (`.github/dependabot.yml`) | Automated dependency update PRs | Configure `npm`, `docker`, and `github-actions` ecosystems on a weekly schedule. |
+
 ## Testing report and actions to be taken
 
 Due to credit allocation, all I managed at this time is to assess the app, fixes not implimented yet, but the report and actions are here should you like to explore this further.
