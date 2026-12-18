@@ -1,5 +1,11 @@
 # Cybersecurity Assurance Checklist
 
+[![CI](https://github.com/deffus/50controls/actions/workflows/ci.yml/badge.svg)](https://github.com/deffus/50controls/actions/workflows/ci.yml)
+[![Docker Build](https://github.com/deffus/50controls/actions/workflows/docker.yml/badge.svg)](https://github.com/deffus/50controls/actions/workflows/docker.yml)
+[![CodeQL](https://github.com/deffus/50controls/actions/workflows/codeql.yml/badge.svg)](https://github.com/deffus/50controls/actions/workflows/codeql.yml)
+[![Trivy Security Scan](https://github.com/deffus/50controls/actions/workflows/trivy.yml/badge.svg)](https://github.com/deffus/50controls/actions/workflows/trivy.yml)
+[![Gitleaks Secret Scan](https://github.com/deffus/50controls/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/deffus/50controls/actions/workflows/gitleaks.yml)
+
 A portable web application for managing a 50-control cybersecurity baseline assurance checklist with scoring, action tracking, email reminders and reporting.
 
 ## Features
