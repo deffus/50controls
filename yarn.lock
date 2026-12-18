@@ -4616,12 +4616,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:*, @types/react@npm:19.2.18":
+"@types/react@npm:*":
   version: 19.2.18
   resolution: "@types/react@npm:19.2.18"
   dependencies:
     csstype: "npm:^3.2.2"
   checksum: 10c0/d04216172b4b4362b310017c210dfbe019fb4f4e7dffd0313e70b3acb3051d5c3e76e7e84e3cf4c6a3c824993ffadfe3949e589a6398a09d4200e7670e2962de
+  languageName: node
+  linkType: hard
+
+"@types/react@npm:19.3.4":
+  version: 19.3.4
+  resolution: "@types/react@npm:19.3.4"
+  dependencies:
+    csstype: "npm:^3.2.2"
+  checksum: 10c0/e064123fbae0fc1440a97737f1a54f344aae2d324f53822845c55fb2f11b5adfd55a93125200c70febbd14ee3018baf308c9c417e3a2c7179cfe9aad47a8173c
   languageName: node
   linkType: hard
 
@@ -5427,7 +5436,7 @@ __metadata:
     "@types/jsonwebtoken": "npm:9.0.7"
     "@types/node": "npm:22.0.0"
     "@types/plotly.js": "npm:3.0.15"
-    "@types/react": "npm:19.2.18"
+    "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.2.4"
     "@types/react-plotly.js": "npm:2.6.3"
     "@typescript-eslint/eslint-plugin": "npm:8.18.0"
@@ -5463,7 +5472,7 @@ __metadata:
     plotly.js: "npm:4.2.0"
     postcss: "npm:8.5.32"
     prisma: "npm:6.7.0"
-    react: "npm:19.2.8"
+    react: "npm:19.3.1"
     react-chartjs-2: "npm:5.3.0"
     react-datepicker: "npm:6.1.0"
     react-day-picker: "npm:8.10.1"
@@ -10960,10 +10969,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.2.8":
-  version: 19.2.8
-  resolution: "react@npm:19.2.8"
-  checksum: 10c0/5f86bdb56426652fd6d989d30a6f2e603c057272c47c9ca3a3fbe190a3a39ee9ccce937d63cfc039717abed1b8891d6a499134bc35311acc07eafdacd86537cd
+"react@npm:19.3.1":
+  version: 19.3.1
+  resolution: "react@npm:19.3.1"
+  checksum: 10c0/f0ed036d1223562c09c8347858ca712733ea6e27a30db709ee9c3f3f176d3e9e767afce735d59956addf3d030102e256bba82dea635fc1bdb0e01107e98fef10
   languageName: node
   linkType: hard
 
