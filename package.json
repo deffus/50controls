@@ -40,7 +40,7 @@
     "@aws-sdk/client-s3": "3.1190.0",
     "@aws-sdk/s3-request-presigner": "3.1190.0",
     "@azure/storage-blob": "12.34.0",
-    "@floating-ui/react": "0.26.0",
+    "@floating-ui/react": "0.27.20",
     "@headlessui/react": "2.2.10",
     "@hookform/resolvers": "7.0.19",
     "@prisma/client": "6.7.0",
