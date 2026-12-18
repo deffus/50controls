@@ -69,6 +69,20 @@ docker compose logs --tail=100 app db
 # Never run docker compose down -v or delete the database volume unless you deliberately intend to erase its data. Keep the same folder/project name and database password. Email reminders are not configured by these steps.
 ```
 
+### Resetting a Locked-Out Admin Password
+
+If an administrator is locked out and no other `ADMIN` account is available to reset their password from **User Management**, run the out-of-band reset script against the running database:
+
+```bash
+# With Docker Compose (prompts for the new password):
+docker compose --profile setup run --rm init yarn reset-admin-password
+
+# If multiple ADMIN accounts exist, specify the target email:
+docker compose --profile setup run --rm init yarn reset-admin-password --email admin@example.com
+```
+
+For local (non-Docker) setups, run `yarn reset-admin-password [--email admin@example.com]`. The new password must satisfy the same validation rules as in-app resets (12–72 bytes) and immediately invalidates existing sessions for that account.
+
 ## Running Locally (without Docker)-NOT TESTED
 
 ```bash

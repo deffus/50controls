@@ -14,7 +14,8 @@ RUN yarn prisma generate && node docker/stage-client.cjs
 # Explicit one-off database initialization; never run automatically at startup.
 FROM deps AS init
 COPY data ./data
-COPY scripts/seed.ts scripts/safe-seed.ts ./scripts/
+COPY scripts/seed.ts scripts/safe-seed.ts scripts/reset-admin-password.ts ./scripts/
+COPY lib/user-validation.ts ./lib/user-validation.ts
 COPY docker/initialize.cjs ./docker/initialize.cjs
 ENV PORTABLE_INIT=1
 CMD ["node", "docker/initialize.cjs"]
