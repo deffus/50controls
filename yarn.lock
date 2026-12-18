@@ -5396,7 +5396,7 @@ __metadata:
     mapbox-gl: "npm:3.37.0"
     next: "npm:16.5.1"
     next-auth: "npm:5.0.0-beta.32"
-    next-themes: "npm:0.4.0"
+    next-themes: "npm:0.4.6"
     plotly.js: "npm:4.2.0"
     postcss: "npm:8.5.32"
     prisma: "npm:6.7.0"
@@ -9705,13 +9705,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"next-themes@npm:0.4.0":
-  version: 0.4.0
-  resolution: "next-themes@npm:0.4.0"
+"next-themes@npm:0.4.6":
+  version: 0.4.6
+  resolution: "next-themes@npm:0.4.6"
   peerDependencies:
     react: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
     react-dom: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
-  checksum: 10c0/dcecb893b1589daa882e942cd18389ef77277d2cbacb2f2fd5d4cbf13bc8c309d403f49b38adf276dbf23a38c59fd939b994547161249ce36cb7a37e9e6859f1
+  checksum: 10c0/83590c11d359ce7e4ced14f6ea9dd7a691d5ce6843fe2dc520fc27e29ae1c535118478d03e7f172609c41b1ef1b8da6b8dd2d2acd6cd79cac1abbdbd5b99f2c4
   languageName: node
   linkType: hard
 
