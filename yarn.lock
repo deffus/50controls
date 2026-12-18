@@ -3779,17 +3779,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@radix-ui/react-toggle-group@npm:1.1.0":
-  version: 1.1.0
-  resolution: "@radix-ui/react-toggle-group@npm:1.1.0"
+"@radix-ui/react-toggle-group@npm:1.2.4":
+  version: 1.2.4
+  resolution: "@radix-ui/react-toggle-group@npm:1.2.4"
   dependencies:
-    "@radix-ui/primitive": "npm:1.1.0"
-    "@radix-ui/react-context": "npm:1.1.0"
-    "@radix-ui/react-direction": "npm:1.1.0"
-    "@radix-ui/react-primitive": "npm:2.0.0"
-    "@radix-ui/react-roving-focus": "npm:1.1.0"
-    "@radix-ui/react-toggle": "npm:1.1.0"
-    "@radix-ui/react-use-controllable-state": "npm:1.1.0"
+    "@radix-ui/react-context": "npm:1.3.2"
+    "@radix-ui/react-direction": "npm:1.2.2"
+    "@radix-ui/react-primitive": "npm:2.2.3"
+    "@radix-ui/react-roving-focus": "npm:1.2.4"
+    "@radix-ui/react-toggle": "npm:1.2.4"
+    "@radix-ui/react-use-controllable-state": "npm:1.3.3"
   peerDependencies:
     "@types/react": "*"
     "@types/react-dom": "*"
@@ -3800,7 +3799,7 @@ __metadata:
       optional: true
     "@types/react-dom":
       optional: true
-  checksum: 10c0/041ac1ba365cbf237588649d3b0afb45057fa8b2d26c35fbdbf4c39affb959a53ec2a65bb5ffde76fc95b03835d487f5dfc40c2a83605740608b2b7768becde4
+  checksum: 10c0/d2c45e878311ff3cd4860a00d313aca8c81b4c86b1aa0adddca06be5cb9bf19c5eb031093fc2e10156897b708e5acfe71d725ed2234f101f4a30108145708161
   languageName: node
   linkType: hard
 
@@ -3822,6 +3821,27 @@ __metadata:
     "@types/react-dom":
       optional: true
   checksum: 10c0/68af7280b88e1696f0c5b2dfbb53473d45ccc960dc8ae3326aed6086945696f2a4a9d73305a80cd945fb9d33ccf756a3162041d5e89bb713aa5a5231b636b010
+  languageName: node
+  linkType: hard
+
+"@radix-ui/react-toggle@npm:1.2.4":
+  version: 1.2.4
+  resolution: "@radix-ui/react-toggle@npm:1.2.4"
+  dependencies:
+    "@radix-ui/react-primitive": "npm:2.2.3"
+    "@radix-ui/react-use-controllable-state": "npm:1.3.3"
+    "@radix-ui/utils": "npm:0.0.5"
+  peerDependencies:
+    "@types/react": "*"
+    "@types/react-dom": "*"
+    react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+    react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    "@types/react-dom":
+      optional: true
+  checksum: 10c0/d0caa2a3c82fc3e1add059a3b7d8fffad405b65ff62af753addd95e8db9657d782acbcd5d60052d711c62d47ae64e7aa9e310ada415f21d097ef26278a00e501
   languageName: node
   linkType: hard
 
@@ -5465,7 +5485,7 @@ __metadata:
     "@radix-ui/react-tabs": "npm:1.1.0"
     "@radix-ui/react-toast": "npm:1.2.1"
     "@radix-ui/react-toggle": "npm:1.1.0"
-    "@radix-ui/react-toggle-group": "npm:1.1.0"
+    "@radix-ui/react-toggle-group": "npm:1.2.4"
     "@radix-ui/react-tooltip": "npm:1.1.2"
     "@tanstack/react-query": "npm:5.59.0"
     "@types/bcryptjs": "npm:2.4.6"
