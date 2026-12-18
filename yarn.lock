@@ -5448,7 +5448,7 @@ __metadata:
     clsx: "npm:2.1.1"
     cmdk: "npm:1.1.1"
     cookie: "npm:1.0.2"
-    csv: "npm:6.3.11"
+    csv: "npm:6.6.4"
     date-fns: "npm:4.4.0"
     dayjs: "npm:1.11.13"
     dotenv: "npm:18.0.10"
@@ -6352,36 +6352,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"csv-generate@npm:^4.4.2":
-  version: 4.6.1
-  resolution: "csv-generate@npm:4.6.1"
-  checksum: 10c0/df4f7f1c2ad1585316b05e3c93fc6e684c451786c91be4dc9768618de325cd3cac62a1371b29d9703a025fe7c1e1d319c5b5ba82c7f13561114eab448ea4a9ec
+"csv-generate@npm:^4.6.2":
+  version: 4.6.2
+  resolution: "csv-generate@npm:4.6.2"
+  checksum: 10c0/19bdf6c80da1e4cfc8568bf5fd23fb10a96f7161eaf225b25ace5145367e26003586d16f6ad7d02b6a46e95aaef552e0bfaf46b2136a8724d8166fc362ce315d
   languageName: node
   linkType: hard
 
-"csv-parse@npm:^5.6.0":
-  version: 5.6.0
-  resolution: "csv-parse@npm:5.6.0"
-  checksum: 10c0/52f5e6c45359902e0c8e57fc2eeed41366dc6b6d283b495b538dd50c8e8510413d6f924096ea056319cbbb8ed26e111c3a3485d7985c021bcf5abaa9e92425c7
+"csv-parse@npm:^7.0.3":
+  version: 7.0.3
+  resolution: "csv-parse@npm:7.0.3"
+  checksum: 10c0/90d444df5bb14a5531fb87163be5236951a43092934c9ea10e1308cceefdd692c8c0b49f93c616a92a1c9695f371a376268bf45325bb88f60a1328274748cc25
   languageName: node
   linkType: hard
 
-"csv-stringify@npm:^6.5.2":
-  version: 6.8.3
-  resolution: "csv-stringify@npm:6.8.3"
-  checksum: 10c0/55f8978ea09ebf7c259c4cf27432d831ea4f39afcef4ac674ac59f0ca3d3f8ac3f198047dd6e577a0d8b6d554b05776e900416a22424916b94c871672e6184ee
+"csv-stringify@npm:^6.9.0":
+  version: 6.9.0
+  resolution: "csv-stringify@npm:6.9.0"
+  checksum: 10c0/0f27fed691c05b44d6a6aa059f31943cce980317bb92ee6ad44248a40497be5fc9233acb6e53437d1c01adf94c1e04fab0220d047843642843b55ac4f38dbb91
   languageName: node
   linkType: hard
 
-"csv@npm:6.3.11":
-  version: 6.3.11
-  resolution: "csv@npm:6.3.11"
+"csv@npm:6.6.4":
+  version: 6.6.4
+  resolution: "csv@npm:6.6.4"
   dependencies:
-    csv-generate: "npm:^4.4.2"
-    csv-parse: "npm:^5.6.0"
-    csv-stringify: "npm:^6.5.2"
-    stream-transform: "npm:^3.3.3"
-  checksum: 10c0/984f529928c4eb55a0b93f9d88ea4e866103c579f27a182dc08a378bc02e46fabe065a0fe1249e80b9180ce78912df46f5885824468629312dec7bdf49f55d98
+    csv-generate: "npm:^4.6.2"
+    csv-parse: "npm:^7.0.3"
+    csv-stringify: "npm:^6.9.0"
+    stream-transform: "npm:^3.6.0"
+  checksum: 10c0/4e9d7f21d0d30bbcb368ac2786b5d3a70f0bfaaa54f515c148047c943b5d48f0c9aed10ffbb7dca7e31e97f8776291c3184aed900c3f04e51351d6be3aee8d95
   languageName: node
   linkType: hard
 
@@ -11778,10 +11778,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stream-transform@npm:^3.3.3":
-  version: 3.5.1
-  resolution: "stream-transform@npm:3.5.1"
-  checksum: 10c0/5c8330dcb350f4674899c4de0739f6e5b842872b7331ec47e53c379dc88eea37acc1934cd8a34f439d5525181fd5fa4efe4ad3f9efeb2aef5d51feb128cff819
+"stream-transform@npm:^3.6.0":
+  version: 3.6.0
+  resolution: "stream-transform@npm:3.6.0"
+  checksum: 10c0/9bfac33b1ece3280da12bc8ba1d1694b6e82924f8dfcb859b0ae5a6060eda86ffa82b60a8c332f62a5a379517f01ed8c09e18b8bab86b4ddfc478e033b48d96e
   languageName: node
   linkType: hard
 
