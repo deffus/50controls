@@ -69,7 +69,7 @@
   }
 
   // ---------- helpers ----------
-  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.textContent = String(html); return e; };
   const uniq = (rows, k) => [...new Set(rows.map((r) => r[k]))];
   const sum = (a) => a.reduce((s, v) => s + v, 0);
   function countUp(node, format, target, ms = 900) {
