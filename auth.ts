@@ -3,9 +3,6 @@ import CredentialsProvider from 'next-auth/providers/credentials';
 import { PrismaAdapter } from '@auth/prisma-adapter';
 import { prisma } from '@/lib/prisma';
 import bcrypt from 'bcryptjs';
-import { createHash } from 'node:crypto';
-
-const passwordVersion = (hash: string) => createHash('sha256').update(hash).digest('hex');
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
   adapter: PrismaAdapter(prisma),
@@ -30,7 +27,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         if (!user) return null;
         const isValid = await bcrypt.compare(credentials.password as string, user.password);
         if (!isValid) return null;
-        return { id: user.id, name: user.name, email: user.email, role: user.role, themePref: user.themePref, passwordVersion: passwordVersion(user.password) };
+        return { id: user.id, name: user.name, email: user.email, role: user.role, themePref: user.themePref, passwordVersion: user.password };
       },
     }),
   ],
@@ -45,7 +42,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         where: { id: token.id },
         select: { password: true, role: true, name: true, email: true, themePref: true },
       });
-      if (!current || passwordVersion(current.password) !== token.passwordVersion) return null;
+      if (!current || current.password !== token.passwordVersion) return null;
       // Never accept role or identity fields submitted via a client session update.
       token.role = current.role;
       token.name = current.name;
